@@ -37,7 +37,21 @@ Developers will reference the SRS for functional and non-functional requirements
 Future maintainers will rely on the SRS to guide updates, bug fixes, and enhancements to EduTrack, ensuring continued compliance with university standards.
 
 #### [1.3.4 Project Coordinators (if applicable)](#134-project-coordinators-if-applicable)
-If project coordinators are involved, they will use the SRS to monitor project scope, progress, and alignment with stakeholder expectations.
+
+For this project, coordination and oversight are provided by the following individuals:
+
+**Development Team:**
+- Sumaya Suimee (2211218042)
+- Most Yeanur Akter (2121800642)
+- Atique Shahrier Chaklader (2132882642)
+- Samiyeel Alim Binaaf (2212779042)
+
+**Faculty Supervisor:**  
+- 
+
+**Teaching Assistant (TA):**  
+-
+
 
 > *Note: The SRS is not intended for general student or faculty use; it is a technical reference for those responsible for building, deploying, and maintaining the EduTrack system.*
 
