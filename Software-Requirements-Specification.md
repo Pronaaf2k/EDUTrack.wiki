@@ -47,10 +47,10 @@ For this project, coordination and oversight are provided by the following indiv
 - Samiyeel Alim Binaaf (2212779042)
 
 **Faculty Supervisor:**  
-- 
+- Md. Musfique Anwar (MMA1)
 
 **Teaching Assistant (TA):**  
--
+- Assaduzzaman Munna (2211796042)
 
 
 > *Note: The SRS is not intended for general student or faculty use; it is a technical reference for those responsible for building, deploying, and maintaining the EduTrack system.*
