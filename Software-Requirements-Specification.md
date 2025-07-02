@@ -200,25 +200,25 @@ This section details the specific needs and expectations of each user class with
 EduTrack is a web application utilizing modern frameworks and designed to operate smoothly for NSU users and admins.
 
 #### [2.3.1 Development Environment](#231-development-environment)
-- **Node.js (v18+) and npm/yarn** required to build and manage the project :contentReference[oaicite:1]{index=1}.
-- **Minimum hardware**: 4 GB RAM, 10 GB storage recommended for development :contentReference[oaicite:2]{index=2}.
-- **Code editor and browser** needed for development and testing: Chrome, Firefox, Edge, Safari :contentReference[oaicite:3]{index=3}.
+- **Node.js (v18+) and npm/yarn** required to build and manage the project. 
+- **Minimum hardware**: 4 GB RAM, 10 GB storage recommended for development. 
+- **Code editor and browser** needed for development and testing: Chrome, Firefox, Edge, Safari. 
 
 #### [2.3.2 Front-end Runtime Environment](#232-front-end-runtime-environment)
-- Uses **ReactJS (v19)** for UI with fast rendering via Virtual DOM and component-based architecture :contentReference[oaicite:4]{index=4}.
-- **Vite** is used as the build tool and dev server; supports hot-module replacement and optimized production builds :contentReference[oaicite:5]{index=5}.
-- **Tailwind CSS (v4.x)** integrated via `@tailwindcss/vite`, providing utility-first styling :contentReference[oaicite:6]{index=6}.
+- Uses **ReactJS (v19)** for UI with fast rendering via Virtual DOM and component-based architecture.
+- **Vite** is used as the build tool and dev server; supports hot-module replacement and optimized production builds. 
+- **Tailwind CSS (v4.x)** integrated via `@tailwindcss/vite`, providing utility-first styling. 
 
 #### [2.3.3 Backend Database](#233-backend-database)
-- Utilizes **MongoDB**, accessible via MongoDB Atlas or on-premise deployments—ideal for flexible, document-oriented data :contentReference[oaicite:7]{index=7}.
+- Utilizes **MongoDB**, accessible via MongoDB Atlas or on-premise deployments—ideal for flexible, document-oriented data. 
 
 #### [2.3.4 Production Build and Deployment](#234-production-build-and-deployment)
-- Front-end compiled via `vite build` or `npm run build`, generating hashed static assets for efficient caching :contentReference[oaicite:8]{index=8}.
-- Can be served on Node/Express, Nginx, or any static HTTP server—ideal for containerized or cloud deployments :contentReference[oaicite:9]{index=9}.
+- Front-end compiled via `vite build` or `npm run build`, generating hashed static assets for efficient caching.
+- Can be served on Node/Express, Nginx, or any static HTTP server—ideal for containerized or cloud deployments.
 
 #### [2.3.5 Interoperability](#235-interoperability)
 - Communicates with backend services or third-party APIs using RESTful endpoints and JSON payloads.
-- Vite proxy settings may route API calls during development to support cross-origin scenarios :contentReference[oaicite:10]{index=10}.
+- Vite proxy settings may route API calls during development to support cross-origin scenarios.
 
 #### [2.3.6 Network Requirements](#236-network-requirements)
 - Requires a stable internet connection (wired or Wi‑Fi) for development, deployment, and runtime.
@@ -227,7 +227,7 @@ EduTrack is a web application utilizing modern frameworks and designed to operat
 #### [2.3.7 Security Considerations](#237-security-considerations)
 - All communication secured via HTTPS/TLS.
 - Backend and database environments should follow NSU’s standard security configurations and firewall policies.
-- Production build minimizes source exposure and includes best-practice optimizations :contentReference[oaicite:11]{index=11}.
+- Production build minimizes source exposure and includes best-practice optimizations.
 
 ### [2.4 Constraints](#24-constraints)
 
