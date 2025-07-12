@@ -129,23 +129,12 @@ In EduTrack, user classes are distinguished to address the specific roles and ne
 - Oversee department-level academic data and reports.
 - Coordinate with faculty regarding course and grade management.
 
-#### [2.1.4 User Class: Deans](#214-user-class-deans)
-**Characteristics:**
-- Monitor department-wide academic activities and performance metrics.
-- Collaborate with department chairs on policy enforcement and academic decisions.
-- Access higher-level academic reports and system analytics.
-
-#### [2.1.5 User Class: IT Administrators](#215-user-class-it-administrators)
+#### [2.1.4 User Class: IT Administrators](#215-user-class-it-administrators)
 **Characteristics:**
 - Manage backend operations, user accounts, and data integrity.
 - Enforce platform security, monitor activity, and troubleshoot system issues.
 - Oversee deployment, updates, and maintenance of EduTrack.
 
-#### [2.1.6 User Class: Super Admin (Head of IT)](#216-user-class-super-admin-head-of-it)
-**Characteristics:**
-- Possess the highest-level administrative controls across the entire platform.
-- Manage all users, system configurations, and critical operations.
-- Ensure policy compliance, data protection, and business continuity.
 
 Tailoring EduTrack to these user classes ensures each group experiences a seamless workflow, while administrators and super admins have the tools necessary to maintain the platform's overall reliability and security.
 
@@ -173,21 +162,11 @@ This section details the specific needs and expectations of each user class with
 - Access to reports for faculty and student metrics within the department.
 - Secure role-based access to sensitive data and decision-making tools.
 
-#### [2.2.4 Deans](#224-deans)
-- Department-wide reporting and analytics tools.
-- Collaboration features for working with department chairs and faculty.
-- High-level access to academic trends and policy enforcement tools.
-
-#### [2.2.5 IT Administrators](#225-it-administrators)
+#### [2.2.4 IT Administrators](#225-it-administrators)
 - Robust backend management tools for accounts, data integrity, and system security.
 - Real-time system monitoring and error reporting.
 - Tools for deploying updates, troubleshooting, and maintaining uptime.
 - Granular control over user roles, permissions, and platform configuration.
-
-#### [2.2.6 Super Admin (Head of IT)](#226-super-admin-head-of-it)
-- Full system access and control over all administrative operations.
-- Tools for auditing system activity, enforcing policies, and managing crisis response.
-- Comprehensive backup and recovery solutions.
 
 #### [2.2.7 General User Needs](#227-general-user-needs)
 - Secure and easy authentication for all users.
