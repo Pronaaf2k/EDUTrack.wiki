@@ -1,1 +1,1 @@
-# Documentation
+[Documentations](https://github.com/Pronaaf2k/EDUTrack/tree/main/resources)
